@@ -18,4 +18,5 @@ public class StageShareEntryDto
     [Key(10)] public string StageName { get; set; } = string.Empty;
     [Key(11)] public int StageFormatVersion { get; set; }
     [Key(12)] public Guid? PlaceId { get; set; }
+    [Key(13)] public string PlaceName { get; set; } = string.Empty;
 }
