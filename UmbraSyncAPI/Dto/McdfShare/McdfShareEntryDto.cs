@@ -19,4 +19,5 @@ public class McdfShareEntryDto
     [Key(11)] public long DataSize { get; set; }
     [Key(12)] public int Format { get; set; }
     [Key(13)] public bool CanDecrypt { get; set; }
+    [Key(14)] public bool DownloadBlocked { get; set; }
 }

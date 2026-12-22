@@ -18,4 +18,5 @@ public class McdfSharePayloadDto
     [Key(9)] public int Format { get; set; }
     [Key(10)] public string OwnerUid { get; set; } = string.Empty;
     [Key(11)] public McdfShareEnvelopeDto? Envelope { get; set; }
+    [Key(12)] public bool DownloadBlocked { get; set; }
 }

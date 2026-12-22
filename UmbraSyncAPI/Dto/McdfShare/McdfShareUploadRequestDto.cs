@@ -16,4 +16,5 @@ public class McdfShareUploadRequestDto
     [Key(8)] public List<string> AllowedSyncshells { get; set; } = [];
     [Key(9)] public int Format { get; set; }
     [Key(10)] public List<McdfShareEnvelopeDto> Envelopes { get; set; } = [];
+    [Key(11)] public bool DownloadBlocked { get; set; }
 }
