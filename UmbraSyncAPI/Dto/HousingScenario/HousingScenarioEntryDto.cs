@@ -19,4 +19,5 @@ public class HousingScenarioEntryDto
     [Key(10)] public IReadOnlyList<string> AllowedEditors { get; set; } = Array.Empty<string>();
     [Key(11)] public bool CanEdit { get; set; }
     [Key(12)] public int ContentRevision { get; set; }
+    [Key(13)] public Guid? PlaceId { get; set; }
 }

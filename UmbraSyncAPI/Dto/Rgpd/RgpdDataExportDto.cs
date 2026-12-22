@@ -67,6 +67,7 @@ public class RgpdDataExportDto
     [Key(52)] public List<RgpdDecorCatalogEntryDto> DecorCatalogEntries { get; set; } = [];
     [Key(53)] public List<Guid> DecorCatalogFavoriteIds { get; set; } = [];
     [Key(54)] public List<RgpdDecorCatalogReportDto> DecorCatalogReportsIssued { get; set; } = [];
+    [Key(55)] public List<RgpdPlaceSummaryDto> Places { get; set; } = [];
 }
 
 [MessagePackObject]
@@ -319,4 +320,33 @@ public class RgpdDecorCatalogReportDto
     [Key(0)] public Guid EntryId { get; set; }
     [Key(1)] public DateTime ReportDate { get; set; }
     [Key(2)] public string Reason { get; set; } = string.Empty;
+}
+
+[MessagePackObject]
+public class RgpdPlaceSummaryDto
+{
+    [Key(0)] public Guid Id { get; set; }
+    [Key(1)] public string Name { get; set; } = string.Empty;
+    [Key(2)] public int Kind { get; set; }
+    [Key(3)] public DateTime CreatedUtc { get; set; }
+    [Key(4)] public DateTime? UpdatedUtc { get; set; }
+    [Key(5)] public bool IsActive { get; set; }
+    [Key(6)] public bool FurnitureEnabled { get; set; }
+    [Key(7)] public bool NpcEnabled { get; set; }
+    [Key(8)] public bool DecorEnabled { get; set; }
+    [Key(9)] public int Audience { get; set; }
+    [Key(10)] public List<string> AllowedUIDs { get; set; } = [];
+    [Key(11)] public List<string> AllowedGIDs { get; set; } = [];
+    [Key(12)] public uint ServerId { get; set; }
+    [Key(13)] public uint TerritoryId { get; set; }
+    [Key(14)] public uint WardId { get; set; }
+    [Key(15)] public uint HouseId { get; set; }
+    [Key(16)] public uint RoomId { get; set; }
+    [Key(17)] public uint DivisionId { get; set; }
+    [Key(18)] public long StageWorldId { get; set; }
+    [Key(19)] public int StageTerritoryId { get; set; }
+    [Key(20)] public int StageWardId { get; set; }
+    [Key(21)] public int StageDivisionId { get; set; }
+    [Key(22)] public int StageHouseId { get; set; }
+    [Key(23)] public int StageRoomId { get; set; }
 }

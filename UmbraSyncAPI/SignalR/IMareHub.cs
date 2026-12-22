@@ -9,6 +9,7 @@ using UmbraSync.API.Dto.Group;
 using UmbraSync.API.Dto.HousingShare;
 using UmbraSync.API.Dto.QuestSync;
 using UmbraSync.API.Dto.Slot;
+using UmbraSync.API.Dto.Place;
 using UmbraSync.API.Dto.StageShare;
 using UmbraSync.API.Dto.User;
 using UmbraSync.API.Dto.WildRp;
@@ -209,6 +210,10 @@ public interface IMareHub
     Task<List<StageShareEntryDto>> StageShareGetForLocation(StageLocationDto location);
     Task<StageShareEntryDto?> StageShareUpdate(StageShareUpdateRequestDto dto);
     Task<bool> StageShareDelete(Guid shareId);
+    Task<List<PlaceEntryDto>?> PlaceGetOwn();
+    Task<PlaceEntryDto?> PlaceSave(PlaceSaveRequestDto dto);
+    Task<bool> PlaceAttachShares(PlaceAttachRequestDto dto);
+    Task<bool> PlaceDelete(Guid placeId);
     Task<DecorCatalogListResponseDto> DecorCatalogList(DecorCatalogListRequestDto dto);
     Task<string?> DecorCatalogGetPreview(Guid id);
     Task<DecorCatalogPayloadDto?> DecorCatalogDownload(Guid id);

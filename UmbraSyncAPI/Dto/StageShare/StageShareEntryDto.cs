@@ -17,4 +17,5 @@ public class StageShareEntryDto
     [Key(9)] public IReadOnlyList<string> AllowedSyncshells { get; set; } = Array.Empty<string>();
     [Key(10)] public string StageName { get; set; } = string.Empty;
     [Key(11)] public int StageFormatVersion { get; set; }
+    [Key(12)] public Guid? PlaceId { get; set; }
 }

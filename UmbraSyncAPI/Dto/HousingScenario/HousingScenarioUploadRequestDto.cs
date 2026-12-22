@@ -17,4 +17,5 @@ public class HousingScenarioUploadRequestDto
     [Key(8)] public List<string> AllowedSyncshells { get; set; } = [];
     [Key(9)] public List<string> AllowedEditors { get; set; } = [];
     [Key(10)] public int? BaseContentRevision { get; set; }
+    [Key(11)] public Guid? PlaceId { get; set; }
 }

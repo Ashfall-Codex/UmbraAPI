@@ -16,4 +16,5 @@ public class StageShareUploadRequestDto
     [Key(8)] public List<string> AllowedSyncshells { get; set; } = [];
     [Key(9)] public string StageName { get; set; } = string.Empty;
     [Key(10)] public int StageFormatVersion { get; set; }
+    [Key(11)] public Guid? PlaceId { get; set; }
 }

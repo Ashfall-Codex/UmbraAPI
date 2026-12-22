@@ -16,4 +16,5 @@ public class HousingShareEntryDto
     [Key(7)] public string OwnerAlias { get; set; } = string.Empty;
     [Key(8)] public IReadOnlyList<string> AllowedIndividuals { get; set; } = Array.Empty<string>();
     [Key(9)] public IReadOnlyList<string> AllowedSyncshells { get; set; } = Array.Empty<string>();
+    [Key(10)] public Guid? PlaceId { get; set; }
 }
