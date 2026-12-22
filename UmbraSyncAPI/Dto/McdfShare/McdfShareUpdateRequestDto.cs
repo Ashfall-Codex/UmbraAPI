@@ -10,4 +10,5 @@ public class McdfShareUpdateRequestDto
     [Key(2)] public DateTime? ExpiresAtUtc { get; set; }
     [Key(3)] public List<string> AllowedIndividuals { get; set; } = [];
     [Key(4)] public List<string> AllowedSyncshells { get; set; } = [];
+    [Key(5)] public List<McdfShareEnvelopeDto> Envelopes { get; set; } = [];
 }

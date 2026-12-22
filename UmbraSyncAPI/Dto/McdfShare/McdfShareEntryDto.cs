@@ -17,4 +17,6 @@ public class McdfShareEntryDto
     [Key(9)] public IReadOnlyList<string> AllowedIndividuals { get; set; } = Array.Empty<string>();
     [Key(10)] public IReadOnlyList<string> AllowedSyncshells { get; set; } = Array.Empty<string>();
     [Key(11)] public long DataSize { get; set; }
+    [Key(12)] public int Format { get; set; }
+    [Key(13)] public bool CanDecrypt { get; set; }
 }

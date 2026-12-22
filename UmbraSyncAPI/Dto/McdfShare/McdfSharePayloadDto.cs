@@ -15,4 +15,7 @@ public class McdfSharePayloadDto
     [Key(7)] public DateTime? ExpiresAtUtc { get; set; }
     // Taille réelle du chiffré. Si > CipherData.Length, le contenu est à récupérer via McdfShareDownloadStream.
     [Key(8)] public long CipherLength { get; set; }
+    [Key(9)] public int Format { get; set; }
+    [Key(10)] public string OwnerUid { get; set; } = string.Empty;
+    [Key(11)] public McdfShareEnvelopeDto? Envelope { get; set; }
 }
