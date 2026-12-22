@@ -10,7 +10,7 @@
 
   <PropertyGroup>
     <PackageId>Ashfall.UmbraSync.Api</PackageId>
-    <Version>5002.1.0</Version>
+    <Version>5002.2.0</Version>
     <Authors>Ashfall Codex</Authors>
     <Description>Contrats partagés entre le plugin UmbraSync et son serveur : interfaces SignalR, DTO MessagePack, modèles de données et routes HTTP.</Description>
     <PackageTags>ffxiv;dalamud;umbrasync;signalr;messagepack</PackageTags>

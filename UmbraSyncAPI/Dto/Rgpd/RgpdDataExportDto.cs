@@ -310,6 +310,7 @@ public class RgpdDecorCatalogEntryDto
     [Key(7)] public int DisplayCount { get; set; }
     [Key(8)] public int FavoriteCount { get; set; }
     [Key(9)] public int AnchorTerritory { get; set; }
+    [Key(10)] public int NpcCount { get; set; }
 }
 
 [MessagePackObject]
