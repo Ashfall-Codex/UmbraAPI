@@ -11,4 +11,5 @@ public class DecorCatalogListRequestDto
     [Key(3)] public bool OnlyFavorites { get; set; }
     [Key(4)] public int Page { get; set; }
     [Key(5)] public int PageSize { get; set; } = 24;
+    [Key(6)] public int Territory { get; set; }
 }

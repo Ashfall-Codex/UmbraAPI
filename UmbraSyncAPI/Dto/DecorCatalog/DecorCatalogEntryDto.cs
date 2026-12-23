@@ -21,4 +21,5 @@ public class DecorCatalogEntryDto
     [Key(13)] public bool IsFavorite { get; set; }
     [Key(14)] public string? PreviewHash { get; set; }
     [Key(15)] public int NpcCount { get; set; }
+    [Key(16)] public int Territory { get; set; }
 }
