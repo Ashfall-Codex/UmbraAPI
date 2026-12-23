@@ -22,4 +22,7 @@ public class DecorCatalogEntryDto
     [Key(14)] public string? PreviewHash { get; set; }
     [Key(15)] public int NpcCount { get; set; }
     [Key(16)] public int Territory { get; set; }
+    [Key(17)] public float AnchorX { get; set; }
+    [Key(18)] public float AnchorY { get; set; }
+    [Key(19)] public float AnchorZ { get; set; }
 }
