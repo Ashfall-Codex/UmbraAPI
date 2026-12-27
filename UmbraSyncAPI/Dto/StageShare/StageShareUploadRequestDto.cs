@@ -17,4 +17,7 @@ public class StageShareUploadRequestDto
     [Key(9)] public string StageName { get; set; } = string.Empty;
     [Key(10)] public int StageFormatVersion { get; set; }
     [Key(11)] public Guid? PlaceId { get; set; }
+    [Key(12)] public int? BaseContentRevision { get; set; }
+    [Key(13)] public bool Overwrite { get; set; }
+    [Key(14)] public bool IsDelegated { get; set; }
 }

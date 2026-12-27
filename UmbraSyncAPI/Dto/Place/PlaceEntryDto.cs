@@ -21,4 +21,7 @@ public class PlaceEntryDto
     [Key(11)] public List<string> AllowedSyncshells { get; set; } = [];
     [Key(12)] public DateTime CreatedUtc { get; set; }
     [Key(13)] public DateTime? UpdatedUtc { get; set; }
+    [Key(14)] public List<string>? AllowedEditors { get; set; }
+    [Key(15)] public bool EditorsCanEditNpcs { get; set; }
+    [Key(16)] public bool EditorsCanEditDecors { get; set; }
 }

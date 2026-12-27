@@ -205,6 +205,8 @@ public interface IMareHub
     Task<HousingShareEntryDto?> HousingShareUpdate(HousingShareUpdateRequestDto dto);
     Task<bool> HousingShareDelete(Guid shareId);
     Task StageShareUpload(StageShareUploadRequestDto dto);
+    Task<StageSharePublishResultDto> StageSharePublish(StageShareUploadRequestDto dto);
+    Task<List<StageShareEntryDto>> StageShareGetDelegatedToMe();
     Task<StageSharePayloadDto?> StageShareDownload(Guid shareId);
     Task<List<StageShareEntryDto>> StageShareGetOwn();
     Task<List<StageShareEntryDto>> StageShareGetForLocation(StageLocationDto location);
@@ -214,6 +216,7 @@ public interface IMareHub
     Task<PlaceEntryDto?> PlaceSave(PlaceSaveRequestDto dto);
     Task<bool> PlaceAttachShares(PlaceAttachRequestDto dto);
     Task<bool> PlaceDelete(Guid placeId);
+    Task<bool> PlaceLeaveEditing(Guid placeId);
     Task<DecorCatalogListResponseDto> DecorCatalogList(DecorCatalogListRequestDto dto);
     Task<string?> DecorCatalogGetPreview(Guid id);
     Task<DecorCatalogPayloadDto?> DecorCatalogDownload(Guid id);

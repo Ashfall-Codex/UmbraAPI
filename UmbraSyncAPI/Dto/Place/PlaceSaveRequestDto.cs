@@ -19,4 +19,7 @@ public class PlaceSaveRequestDto
     [Key(9)] public PlaceAudience Audience { get; set; } = PlaceAudience.PairsAndSyncshells;
     [Key(10)] public List<string> AllowedIndividuals { get; set; } = [];
     [Key(11)] public List<string> AllowedSyncshells { get; set; } = [];
+    [Key(12)] public List<string>? AllowedEditors { get; set; }
+    [Key(13)] public bool? EditorsCanEditNpcs { get; set; }
+    [Key(14)] public bool? EditorsCanEditDecors { get; set; }
 }

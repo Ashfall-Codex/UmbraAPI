@@ -7,6 +7,7 @@ public enum HousingScenarioUploadStatus
     Success = 0,
     Forbidden = 1,
     Conflict = 2,
+    NotFound = 3,
 }
 
 [MessagePackObject]

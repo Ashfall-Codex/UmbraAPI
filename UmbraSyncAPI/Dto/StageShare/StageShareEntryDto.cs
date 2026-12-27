@@ -19,4 +19,7 @@ public class StageShareEntryDto
     [Key(11)] public int StageFormatVersion { get; set; }
     [Key(12)] public Guid? PlaceId { get; set; }
     [Key(13)] public string PlaceName { get; set; } = string.Empty;
+    [Key(14)] public bool CanEdit { get; set; }
+    [Key(15)] public int? ContentRevision { get; set; }
+    [Key(16)] public string LastEditorUid { get; set; } = string.Empty;
 }

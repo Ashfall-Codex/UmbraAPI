@@ -21,4 +21,5 @@ public class HousingScenarioEntryDto
     [Key(12)] public int ContentRevision { get; set; }
     [Key(13)] public Guid? PlaceId { get; set; }
     [Key(14)] public string PlaceName { get; set; } = string.Empty;
+    [Key(15)] public bool HasPlaceEditors { get; set; }
 }

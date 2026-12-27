@@ -18,4 +18,5 @@ public class HousingScenarioUploadRequestDto
     [Key(9)] public List<string> AllowedEditors { get; set; } = [];
     [Key(10)] public int? BaseContentRevision { get; set; }
     [Key(11)] public Guid? PlaceId { get; set; }
+    [Key(12)] public bool IsDelegated { get; set; }
 }
