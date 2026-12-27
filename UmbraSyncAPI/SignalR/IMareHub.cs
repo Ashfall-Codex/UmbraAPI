@@ -85,6 +85,7 @@ public interface IMareHub
     Task Client_GposeLobbyPushCharacterData(CharaDataDownloadDto charaDownloadDto);
     Task Client_GposeLobbyPushPoseData(UserData userData, PoseData poseData);
     Task Client_GposeLobbyPushWorldData(UserData userData, WorldData worldData);
+    Task Client_StageEditSessionUpdate(StageEditSessionDto session);
 
     Task<ConnectionDto> GetConnectionDto();
 
@@ -212,6 +213,8 @@ public interface IMareHub
     Task<List<StageShareEntryDto>> StageShareGetForLocation(StageLocationDto location);
     Task<StageShareEntryDto?> StageShareUpdate(StageShareUpdateRequestDto dto);
     Task<bool> StageShareDelete(Guid shareId);
+    Task<StageEditSessionDto> StageEditJoin(Guid shareId);
+    Task StageEditLeave(Guid shareId);
     Task<List<PlaceEntryDto>?> PlaceGetOwn();
     Task<PlaceEntryDto?> PlaceSave(PlaceSaveRequestDto dto);
     Task<bool> PlaceAttachShares(PlaceAttachRequestDto dto);
