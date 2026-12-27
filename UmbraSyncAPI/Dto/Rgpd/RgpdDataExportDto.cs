@@ -68,6 +68,10 @@ public class RgpdDataExportDto
     [Key(53)] public List<Guid> DecorCatalogFavoriteIds { get; set; } = [];
     [Key(54)] public List<RgpdDecorCatalogReportDto> DecorCatalogReportsIssued { get; set; } = [];
     [Key(55)] public List<RgpdPlaceSummaryDto> Places { get; set; } = [];
+    [Key(56)] public List<Guid> EditablePlaceIds { get; set; } = [];
+    [Key(57)] public List<Guid> EditableStageShareIds { get; set; } = [];
+    [Key(58)] public List<Guid> LastEditedScenarioIds { get; set; } = [];
+    [Key(59)] public List<Guid> LastEditedStageShareIds { get; set; } = [];
 }
 
 [MessagePackObject]
@@ -255,6 +259,8 @@ public class RgpdShareSummaryDto
     [Key(11)] public uint? WardId { get; set; }
     [Key(12)] public uint? HouseId { get; set; }
     [Key(13)] public uint? RoomId { get; set; }
+    [Key(14)] public List<string> EditorUIDs { get; set; } = [];
+    [Key(15)] public string? LastEditorUID { get; set; }
 }
 
 [MessagePackObject]
@@ -296,6 +302,7 @@ public class RgpdStageShareSummaryDto
     [Key(11)] public int DivisionId { get; set; }
     [Key(12)] public int HouseId { get; set; }
     [Key(13)] public int RoomId { get; set; }
+    [Key(14)] public string? LastEditorUID { get; set; }
 }
 
 [MessagePackObject]
@@ -349,4 +356,7 @@ public class RgpdPlaceSummaryDto
     [Key(21)] public int StageDivisionId { get; set; }
     [Key(22)] public int StageHouseId { get; set; }
     [Key(23)] public int StageRoomId { get; set; }
+    [Key(24)] public List<string> EditorUIDs { get; set; } = [];
+    [Key(25)] public bool EditorsCanEditNpcs { get; set; }
+    [Key(26)] public bool EditorsCanEditDecors { get; set; }
 }
