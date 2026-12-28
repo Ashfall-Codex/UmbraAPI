@@ -25,4 +25,7 @@ public class DecorCatalogEntryDto
     [Key(17)] public float AnchorX { get; set; }
     [Key(18)] public float AnchorY { get; set; }
     [Key(19)] public float AnchorZ { get; set; }
+    [Key(20)] public int AnchorWorld { get; set; }
+    [Key(21)] public int AnchorWard { get; set; }
+    [Key(22)] public int AnchorDivision { get; set; }
 }

@@ -17,4 +17,7 @@ public class DecorCatalogPublishRequestDto
     [Key(9)] public int StageFormatVersion { get; set; }
     [Key(10)] public int FileCount { get; set; }
     [Key(11)] public long TotalBytes { get; set; }
+    [Key(12)] public int AnchorWorld { get; set; }
+    [Key(13)] public int AnchorWard { get; set; }
+    [Key(14)] public int AnchorDivision { get; set; }
 }
